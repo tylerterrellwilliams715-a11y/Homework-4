@@ -1,0 +1,140 @@
+
+body {
+	background-color: lavender;
+	color: indigo;
+	font-family: Arial, sans-serif;
+	font-size: 16px;
+}
+
+h1 {
+	color: purple;
+	font-size: 28px;
+}
+
+
+.header-flex {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	gap: 15px;
+}
+
+.nav-links {
+	display: flex;
+	gap: 10px;
+	margin-bottom: 15px;
+}
+
+.nav-links a {
+	background-color: white;
+	color: purple;
+	border: 1px solid purple;
+	padding: 8px 12px;
+	text-decoration: none;
+}
+
+.nav-links a:hover {
+	background-color: purple;
+	color: white;
+}
+
+
+.tables-flex {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	gap: 15px;
+}
+
+.card-item {
+	box-sizing: border-box;
+	background-color: white;
+	border: 2px solid purple;
+	padding: 15px;
+}
+
+
+header {
+	padding: 15px;
+	border: 2px solid purple;
+	margin: 10px 0;
+	background-color: thistle;
+}
+
+.schedule-box {
+	padding: 10px;
+	border: 2px solid purple;
+	margin: 15px auto;
+	background-color: white;
+	width: 100%;
+	border-collapse: collapse;
+}
+
+footer {
+	padding: 10px;
+	border: 2px solid indigo;
+	margin: 20px 0 0 0;
+	background-color: thistle;
+	text-align: center;
+}
+
+
+tr:hover {
+	background-color: lavender;
+}
+
+input:focus {
+	background-color: thistle;
+	border: 2px solid purple;
+}
+
+
+@media (max-width: 600px) {
+	body {
+		font-size: 15px;
+		text-align: center;
+	}
+
+	.header-flex,
+	.nav-links,
+	.tables-flex {
+		flex-direction: column;
+		align-items: center;
+	}
+
+	.nav-links a {
+		width: 80%;
+		padding: 12px;
+		font-size: 16px;
+	}
+
+	.card-item {
+		width: 100%;
+	}
+}
+
+
+@media (max-width: 1024px) {
+	body {
+		font-size: 15px;
+	}
+
+	.card-item {
+		flex: 1 1 calc(50% - 15px);
+	}
+}
+
+
+@media (min-width: 1025px) {
+	body {
+		margin: 30px 60px;
+	}
+
+	.tables-flex {
+		gap: 25px;
+	}
+
+	.card-item {
+		flex: 1 1 calc(33.333% - 25px);
+	}
+}
